@@ -23,57 +23,60 @@ const siteConfig = {
     favicon512: "/icons/icon-512.png",
 
     colors: {
+      /* ── Argent/Chrome — couleur dominante du logo ── */
       primary: {
-        50:  "#eff6ff",
-        100: "#dbeafe",
-        200: "#bfdbfe",
-        300: "#93c5fd",
-        400: "#60a5fa",
-        500: "#3b82f6",
-        600: "#2563eb",
-        700: "#1d4ed8",
-        800: "#1e3a8a",
-        900: "#1a3a6b",
-        950: "#0f2347",
+        50:  "#f9fafb",
+        100: "#f3f4f6",
+        200: "#e5e7eb",
+        300: "#d1d5db",
+        400: "#9ca3af",
+        500: "#6b7280",  // argent neutre
+        600: "#4b5563",
+        700: "#374151",
+        800: "#1f2937",
+        900: "#111827",
+        950: "#030712",
       },
+      /* ── Blanc nacré/Argent clair — reflets et étoiles du logo ── */
       secondary: {
-        50:  "#fffbeb",
-        100: "#fef3c7",
-        200: "#fde68a",
-        300: "#fcd34d",
-        400: "#fbbf24",
-        500: "#f5a623",
-        600: "#d97706",
-        700: "#b45309",
-        800: "#92400e",
-        900: "#78350f",
-        950: "#451a03",
+        50:  "#ffffff",  // blanc pur
+        100: "#f8fafc",
+        200: "#f1f5f9",
+        300: "#e2e8f0",
+        400: "#cbd5e1",
+        500: "#94a3b8",  // argent clair
+        600: "#64748b",
+        700: "#475569",
+        800: "#334155",
+        900: "#1e293b",
+        950: "#0f172a",
       },
+      /* ── Anthracite profond — fond du logo, thème dark ── */
       surface: {
-        50:  "#030712",
-        100: "#111827",
-        200: "#1f2937",
-        300: "#374151",
-        400: "#4b5563",
-        500: "#6b7280",
-        600: "#9ca3af",
-        700: "#d1d5db",
-        800: "#e5e7eb",
-        900: "#f3f4f6",
-        950: "#ffffff",
+        50:  "#f8f9fa",
+        100: "#f1f3f5",
+        200: "#e9ecef",
+        300: "#dee2e6",
+        400: "#ced4da",
+        500: "#adb5bd",
+        600: "#6c757d",
+        700: "#495057",
+        800: "#343a40",
+        900: "#212529",
+        950: "#0d0f10",  // anthracite quasi-noir du logo
       },
     },
 
     theme: "dark",
-  },                        /* ← accolade fermante branding — manquait dans ton fichier */
+  },
 
   /* ──────────────────────────────────────────
      PWA
   ────────────────────────────────────────── */
   pwa: {
     shortName:       "Y-D VTC",
-    themeColor:      "#ffffff",
-    backgroundColor: "#ffffff",
+    themeColor:      "#0d0f10",   // anthracite du logo
+    backgroundColor: "#0d0f10",
     startUrl:        "/",
     display:         "standalone",
     orientation:     "portrait",
@@ -91,7 +94,7 @@ const siteConfig = {
   ────────────────────────────────────────── */
   contact: {
     phoneDisplay: "+221 77 821 74 87",
-    phoneE164:    "221778217487",      /* ← était "221" incomplet dans ton fichier */
+    phoneE164:    "221778217487",
 
     email:   "",
     address: "Dakar, Sénégal",
