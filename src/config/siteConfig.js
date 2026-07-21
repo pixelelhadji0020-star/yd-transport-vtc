@@ -64,7 +64,7 @@ const siteConfig = {
       },
     },
 
-    theme: "light",
+    theme: "dark",
   },                        /* ← accolade fermante branding — manquait dans ton fichier */
 
   /* ──────────────────────────────────────────
